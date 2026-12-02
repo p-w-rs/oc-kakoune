@@ -1,0 +1,20 @@
+[workspace]
+name = "oc-kakoune"
+version = "1.0.0"
+description = "Kakoune for OpenCode agents (with kakophony)"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "osx-64", "linux-64", "linux-aarch64"]
+
+[dependencies]
+nodejs = "24.*"
+
+[tasks]
+deps = "node scripts/deps.mjs"
+deps-update = "node scripts/deps.mjs --refresh --shrinkwrap"
+check = { cmd = "npm run check", depends-on = ["deps"] }
+test = { cmd = "npm test", depends-on = ["check"] }
+install = { cmd = "node scripts/install.mjs", depends-on = ["test"] }
+install-dev = { cmd = "node scripts/install.mjs --dev", depends-on = ["deps"] }
+uninstall = { cmd = "node scripts/install.mjs --uninstall", depends-on = ["deps"] }
+rollback = { cmd = "node scripts/install.mjs --rollback", depends-on = ["deps"] }
+install-status = { cmd = "node scripts/install.mjs --status", depends-on = ["deps"] }

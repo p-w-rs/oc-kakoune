@@ -1,0 +1,46 @@
+{
+  "name": "oc-kakoune",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "description": "Kakoune for OpenCode agents (with kakophony): see what the user sees in Kakoune, read buffers with their unsaved changes, and edit through Kakoune's undo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/p-w-rs/oc-kakoune.git"
+  },
+  "homepage": "https://github.com/p-w-rs/oc-kakoune#readme",
+  "exports": {
+    ".": "./plugin/index.ts"
+  },
+  "files": [
+    "plugin/*.ts",
+    "!plugin/*.test.ts",
+    "scripts/*.mjs",
+    "README.md",
+    "pixi.toml",
+    "pixi.lock",
+    "npm-shrinkwrap.json",
+    "tsconfig.json"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test plugin/*.test.ts scripts/*.test.ts"
+  },
+  "dependencies": {
+    "jsonc-parser": "3.3.1"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.3",
+    "@types/node": "24.10.0",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}
