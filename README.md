@@ -5,7 +5,7 @@ file, the cursor, your selection), read buffers with your unsaved changes, point
 edit through Kakoune, as one step you can undo with `u`. It needs
 [kakophony](https://github.com/p-w-rs/kakophony), which brings OpenCode into Kakoune (ask about
 the selection, follow the conversation, answer permission requests) and runs the small daemon
-this plugin talks to. macOS and Linux; the current OpenCode (2.4.3).
+this plugin talks to. macOS and Linux; the current OpenCode (2.4.5).
 
 | Tool | What agents can do | Permission it asks |
 |---|---|---|

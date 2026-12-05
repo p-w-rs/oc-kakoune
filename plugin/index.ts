@@ -6,7 +6,7 @@ import { dirname, isAbsolute, relative, resolve } from "node:path"
 import { type Attached, DaemonError, defaultRegistry, listAttached, request } from "./daemon.js"
 
 export const PLUGIN_ID = "oc-kakoune"
-export const VERSION = "1.0.0"
+export const VERSION = "1.0.1"
 
 export interface KakouneOptions {
   /** Where kakophony's daemons register (absolute); default $XDG_STATE_HOME/kakophony/opencode. */
